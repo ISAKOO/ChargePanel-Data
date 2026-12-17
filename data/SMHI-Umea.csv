@@ -6,12 +6,12 @@ Lufttemperatur;medelvärde 1 dygn, 1 gång/dygn, kl 00;celsius
 
 Tidsperiod (fr.o.m);Tidsperiod (t.o.m);Höjd (meter över havet);Latitud (decimalgrader);Longitud (decimalgrader)
 1965-01-01 00:00:00;1981-07-06 23:59:59;7.0;63.7947;20.2918
-1981-07-01 00:00:00;2026-12-17 14:20:18;7.31;63.7931;20.2800
+1981-07-01 00:00:00;2026-12-17 15:20:21;7.31;63.7931;20.2800
 
 Från Datum Tid (UTC);Till Datum Tid (UTC);Representativt dygn;Lufttemperatur;Kvalitet;;Tidsutsnitt:
 2026-08-09 00:00:01;2026-08-10 00:00:00;2026-08-09;14.6;Y;;Data från senaste fyra månaderna
 2026-08-10 00:00:01;2026-08-11 00:00:00;2026-08-10;14.2;Y;;Tidsperiod (fr.o.m.) = 2026-08-09 00:00:01 (UTC)
-2026-08-11 00:00:01;2026-08-12 00:00:00;2026-08-11;13.7;Y;;Tidsperiod (t.o.m.) = 2026-12-17 14:00:00 (UTC)
+2026-08-11 00:00:01;2026-08-12 00:00:00;2026-08-11;13.7;Y;;Tidsperiod (t.o.m.) = 2026-12-17 15:00:00 (UTC)
 2026-08-12 00:00:01;2026-08-13 00:00:00;2026-08-12;13.7;Y;;Medelvärdet är beräknat för = 24 timmar
 2026-08-13 00:00:01;2026-08-14 00:00:00;2026-08-13;11.4;Y;;
 2026-08-14 00:00:01;2026-08-15 00:00:00;2026-08-14;15.1;Y;;Kvalitetskoderna:
