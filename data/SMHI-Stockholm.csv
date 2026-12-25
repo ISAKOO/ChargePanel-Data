@@ -5,26 +5,25 @@ Parameternamn;Beskrivning;Enhet
 Lufttemperatur;medelvärde 1 dygn, 1 gång/dygn, kl 00;celsius
 
 Tidsperiod (fr.o.m);Tidsperiod (t.o.m);Höjd (meter över havet);Latitud (decimalgrader);Longitud (decimalgrader)
-1949-01-01 00:00:00;2026-12-24 23:20:20;14.0;59.3537;17.9513
+1949-01-01 00:00:00;2026-12-25 23:20:14;14.0;59.3537;17.9513
 
 Från Datum Tid (UTC);Till Datum Tid (UTC);Representativt dygn;Lufttemperatur;Kvalitet;;Tidsutsnitt:
-2026-08-16 00:00:01;2026-08-17 00:00:00;2026-08-16;18.2;Y;;Data från senaste fyra månaderna
-2026-08-17 00:00:01;2026-08-18 00:00:00;2026-08-17;16.3;Y;;Tidsperiod (fr.o.m.) = 2026-08-16 00:00:01 (UTC)
-2026-08-18 00:00:01;2026-08-19 00:00:00;2026-08-18;16.1;Y;;Tidsperiod (t.o.m.) = 2026-12-24 23:00:00 (UTC)
-2026-08-19 00:00:01;2026-08-20 00:00:00;2026-08-19;15.5;Y;;Medelvärdet är beräknat för = 24 timmar
-2026-08-20 00:00:01;2026-08-21 00:00:00;2026-08-20;16.5;Y;;
-2026-08-21 00:00:01;2026-08-22 00:00:00;2026-08-21;15.1;Y;;Kvalitetskoderna:
-2026-08-22 00:00:01;2026-08-23 00:00:00;2026-08-22;15.4;Y;;Grön (G) = Kontrollerade och godkända värden.
-2026-08-23 00:00:01;2026-08-24 00:00:00;2026-08-23;17.1;Y;;Gul (Y) = Misstänkta eller aggregerade värden. Grovt kontrollerade arkivdata och okontrollerade realtidsdata (senaste 2 tim).
-2026-08-24 00:00:01;2026-08-25 00:00:00;2026-08-24;16.4;Y;;
-2026-08-25 00:00:01;2026-08-26 00:00:00;2026-08-25;16.2;Y;;Nätinformation:
-2026-08-26 00:00:01;2026-08-27 00:00:00;2026-08-26;16.3;Y;;SMHIs Stationsnät: Data samlas in och lagras i SMHIs databaser. Data kvalitetskontrolleras vilket innebär att felaktiga data korrigeras och att databortfall kompletteras utifrån expertbedömning där det är möjligt. De flesta stationerna övervakas, inspekteras och underhålls löpande av SMHI.
-2026-08-27 00:00:01;2026-08-28 00:00:00;2026-08-27;16.3;Y;;Övriga stationer: Data samlas in och lagras i SMHIs databaser. Datakvaliteten är för SMHI okänd då SMHI varken utför kvalitetskontroll på data eller inspektioner på stationerna.
-2026-08-28 00:00:01;2026-08-29 00:00:00;2026-08-28;17.1;Y;;
-2026-08-29 00:00:01;2026-08-30 00:00:00;2026-08-29;16.5;Y;;Möjliga orsaker till saknade data:
-2026-08-30 00:00:01;2026-08-31 00:00:00;2026-08-30;17.2;Y;;– stationen eller givaren har varit ur funktion.
-2026-08-31 00:00:01;2026-09-01 00:00:00;2026-08-31;17.5;Y;;– stationen har endast levererat värden med kvalitetskod Röd (R). Dessa levereras ej.
-2026-09-01 00:00:01;2026-09-02 00:00:00;2026-09-01;16.5;Y
+2026-08-17 00:00:01;2026-08-18 00:00:00;2026-08-17;16.3;Y;;Data från senaste fyra månaderna
+2026-08-18 00:00:01;2026-08-19 00:00:00;2026-08-18;16.1;Y;;Tidsperiod (fr.o.m.) = 2026-08-17 00:00:01 (UTC)
+2026-08-19 00:00:01;2026-08-20 00:00:00;2026-08-19;15.5;Y;;Tidsperiod (t.o.m.) = 2026-12-25 23:00:00 (UTC)
+2026-08-20 00:00:01;2026-08-21 00:00:00;2026-08-20;16.5;Y;;Medelvärdet är beräknat för = 24 timmar
+2026-08-21 00:00:01;2026-08-22 00:00:00;2026-08-21;15.1;Y;;
+2026-08-22 00:00:01;2026-08-23 00:00:00;2026-08-22;15.4;Y;;Kvalitetskoderna:
+2026-08-23 00:00:01;2026-08-24 00:00:00;2026-08-23;17.1;Y;;Grön (G) = Kontrollerade och godkända värden.
+2026-08-24 00:00:01;2026-08-25 00:00:00;2026-08-24;16.4;Y;;Gul (Y) = Misstänkta eller aggregerade värden. Grovt kontrollerade arkivdata och okontrollerade realtidsdata (senaste 2 tim).
+2026-08-25 00:00:01;2026-08-26 00:00:00;2026-08-25;16.2;Y;;
+2026-08-26 00:00:01;2026-08-27 00:00:00;2026-08-26;16.3;Y;;Nätinformation:
+2026-08-27 00:00:01;2026-08-28 00:00:00;2026-08-27;16.3;Y;;SMHIs Stationsnät: Data samlas in och lagras i SMHIs databaser. Data kvalitetskontrolleras vilket innebär att felaktiga data korrigeras och att databortfall kompletteras utifrån expertbedömning där det är möjligt. De flesta stationerna övervakas, inspekteras och underhålls löpande av SMHI.
+2026-08-28 00:00:01;2026-08-29 00:00:00;2026-08-28;17.1;Y;;Övriga stationer: Data samlas in och lagras i SMHIs databaser. Datakvaliteten är för SMHI okänd då SMHI varken utför kvalitetskontroll på data eller inspektioner på stationerna.
+2026-08-29 00:00:01;2026-08-30 00:00:00;2026-08-29;16.5;Y;;
+2026-08-30 00:00:01;2026-08-31 00:00:00;2026-08-30;17.2;Y;;Möjliga orsaker till saknade data:
+2026-08-31 00:00:01;2026-09-01 00:00:00;2026-08-31;17.5;Y;;– stationen eller givaren har varit ur funktion.
+2026-09-01 00:00:01;2026-09-02 00:00:00;2026-09-01;16.5;Y;;– stationen har endast levererat värden med kvalitetskod Röd (R). Dessa levereras ej.
 2026-09-02 00:00:01;2026-09-03 00:00:00;2026-09-02;15.9;Y
 2026-09-03 00:00:01;2026-09-04 00:00:00;2026-09-03;15.4;Y
 2026-09-04 00:00:01;2026-09-05 00:00:00;2026-09-04;12.6;Y
@@ -138,3 +137,4 @@ Från Datum Tid (UTC);Till Datum Tid (UTC);Representativt dygn;Lufttemperatur;Kv
 2026-12-21 00:00:01;2026-12-22 00:00:00;2026-12-21;3.8;Y
 2026-12-22 00:00:01;2026-12-23 00:00:00;2026-12-22;2.3;Y
 2026-12-23 00:00:01;2026-12-24 00:00:00;2026-12-23;2.1;Y
+2026-12-24 00:00:01;2026-12-25 00:00:00;2026-12-24;4.3;Y
