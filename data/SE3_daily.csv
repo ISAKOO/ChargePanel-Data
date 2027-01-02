@@ -1,2 +1,3 @@
 date,ore_kwh,source
 2027-01-01,77.19740625,https://www.elprisetjustnu.se/api/v1/prices/2027/01-01_SE3.json
+2027-01-02,121.30501041666668,https://www.elprisetjustnu.se/api/v1/prices/2027/01-02_SE3.json
